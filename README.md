@@ -1,2 +1,6 @@
-# KU-CTF
-Capture the flag  organized by -Kathmandu University 2026
+# 🛡️ KUCTF2026 – Capture The Flag
+
+ **Kathmandu University's KUCC KUCTF2026**.
+
+This repository contains challenges, of Kathmandu University's KUCC KUCTF2026.
+
